@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aether Supply — Simple, modern everyday tech and carry essentials." />
+  <title>Aether Supply — Minimal Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#main-content" class="brand" aria-label="Aether Supply Home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#18181B" />
+          <circle cx="16" cy="16" r="7" stroke="#C97D4B" stroke-width="2.2" />
+          <circle cx="16" cy="16" r="2.5" fill="#FAF8F5" />
+        </svg>
+        <span>AETHER SUPPLY</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#catalog" class="nav-link">Shop</a></li>
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#featured" class="cart-pill" aria-label="Shopping bag with 1 item">Bag (1)</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">New Collection</span>
+          <h1 id="hero-title">Minimalist gear for work &amp; daily carry.</h1>
+          <p class="hero-tagline">
+            Clean, durable essentials crafted from aluminum, leather, and weatherproof fabric.
+          </p>
+          <a href="#catalog" class="btn btn-primary">Shop Collection</a>
+        </div>
+        <figure class="hero-media">
+          <img
+            src="images/hero-setup.svg"
+            alt="Minimalist desk setup with monitor, speaker, and brass lamp"
+            width="800"
+            height="600"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- PRODUCT LISTING + FILTER SIDEBAR -->
+    <section id="catalog" class="section catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading" class="section-title">Shop Products</h2>
+
+        <div class="catalog-layout">
+          <aside class="filter-sidebar" aria-label="Product Filters">
+            <form class="filter-form" action="#catalog">
+              <h3>Filters</h3>
+
+              <fieldset class="filter-group">
+                <legend>Category</legend>
+                <label class="filter-check">
+                  <input type="checkbox" name="category" value="all" checked />
+                  <span>All Items</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="category" value="audio" />
+                  <span>Audio</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="category" value="workspace" />
+                  <span>Workspace</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="category" value="carry" />
+                  <span>Everyday Carry</span>
+                </label>
+              </fieldset>
+
+              <fieldset class="filter-group">
+                <legend>Price</legend>
+                <label class="filter-radio">
+                  <input type="radio" name="price" value="any" checked />
+                  <span>All Prices</span>
+                </label>
+                <label class="filter-radio">
+                  <input type="radio" name="price" value="under-200" />
+                  <span>Under $200</span>
+                </label>
+                <label class="filter-radio">
+                  <input type="radio" name="price" value="200-plus" />
+                  <span>$200 &amp; Above</span>
+                </label>
+              </fieldset>
+            </form>
+          </aside>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/product-headphones.svg" alt="Studio ANC Wireless Headphones" width="600" height="480" />
+              </div>
+              <div class="product-body">
+                <span class="product-cat">Audio</span>
+                <h3>Studio ANC Headphones</h3>
+                <p>Wireless noise-canceling headphones with 40-hour battery.</p>
+                <div class="product-footer">
+                  <span class="product-price">$289</span>
+                  <a href="#featured" class="btn btn-sm">View</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/product-watch.svg" alt="Chronos 01 Minimalist Watch" width="600" height="480" />
+              </div>
+              <div class="product-body">
+                <span class="product-cat">Everyday Carry</span>
+                <h3>Chronos 01 Watch</h3>
+                <p>Brushed steel case with Italian leather strap.</p>
+                <div class="product-footer">
+                  <span class="product-price">$245</span>
+                  <a href="#featured" class="btn btn-sm">Add to Bag</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/product-keyboard.svg" alt="Tactile 65 Percent Mechanical Keyboard" width="600" height="480" />
+              </div>
+              <div class="product-body">
+                <span class="product-cat">Workspace</span>
+                <h3>Tactile 65% Keyboard</h3>
+                <p>Compact aluminum mechanical keyboard with PBT keycaps.</p>
+                <div class="product-footer">
+                  <span class="product-price">$195</span>
+                  <a href="#featured" class="btn btn-sm">Add to Bag</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/product-backpack.svg" alt="Nomad 24L Weatherproof Backpack" width="600" height="480" />
+              </div>
+              <div class="product-body">
+                <span class="product-cat">Everyday Carry</span>
+                <h3>Nomad 24L Pack</h3>
+                <p>Weatherproof daily backpack with 16-inch laptop sleeve.</p>
+                <div class="product-footer">
+                  <span class="product-price">$175</span>
+                  <a href="#featured" class="btn btn-sm">Add to Bag</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCT DETAIL + ADD TO CART -->
+    <section id="featured" class="section detail-section" aria-labelledby="detail-heading">
+      <div class="container detail-grid">
+        <figure class="detail-image">
+          <img
+            src="images/product-headphones.svg"
+            alt="Aether Studio ANC Headphones close-up view"
+            width="600"
+            height="480"
+          />
+        </figure>
+
+        <div class="detail-info">
+          <span class="eyebrow">Featured Product</span>
+          <h2 id="detail-heading">Studio ANC Headphones</h2>
+          <p class="detail-price">$289.00</p>
+          <p class="detail-desc">
+            Precision-tuned 40mm drivers, hybrid active noise cancellation, and memory-foam cushions for all-day comfort.
+          </p>
+
+          <form class="add-to-cart-form" action="#contact">
+            <fieldset class="variant-group">
+              <legend>Finish</legend>
+              <div class="variant-pills">
+                <input type="radio" id="finish-obsidian" name="finish" value="obsidian" checked />
+                <label for="finish-obsidian">Obsidian</label>
+
+                <input type="radio" id="finish-titanium" name="finish" value="titanium" />
+                <label for="finish-titanium">Titanium</label>
+
+                <input type="radio" id="finish-sand" name="finish" value="sand" />
+                <label for="finish-sand">Sand</label>
+              </div>
+            </fieldset>
+
+            <div class="cart-row">
+              <div class="qty-field">
+                <label for="qty">Qty</label>
+                <input id="qty" type="number" name="quantity" min="1" max="10" value="1" required />
+              </div>
+              <button type="submit" class="btn btn-primary btn-cart">Add to Bag</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMPLE CONTACT / INQUIRY FORM -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-wrap">
+        <h2 id="contact-heading" class="section-title">Contact Us</h2>
+        <p class="contact-sub">Have a question about an order or product? Send us a quick message.</p>
+
+        <form class="inquiry-form" action="#contact">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="3" placeholder="How can we help?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aether Supply. All rights reserved.</p>
+      <a href="mailto:studio@aethersupply.example" class="footer-email">studio@aethersupply.example</a>
+      <div class="social-icons">
+        <a href="#contact" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+        <a href="#contact" aria-label="X">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+            <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
